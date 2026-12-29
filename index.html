@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dylan Craft - Creative Design Engineer</title>
+<meta name="description" content="I’m Dylan, a creative design engineer in Hanoi. I design websites and digital products, and I build what I draw, for businesses and agencies.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/motion.css">
+<script src="assets/js/boot.js"></script>
+<script src="assets/js/reel.js"></script>
+</head>
+<body data-page="home">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" data-loader aria-hidden="true">
+  <span class="loader__num" data-loader-num>000</span>
+  <span class="loader__line"></span>
+  <span class="loader__sq"></span>
+</div>
+
+<canvas class="gl" id="gl" aria-hidden="true"></canvas>
+<div class="rails" data-rails aria-hidden="true">
+  <svg><path class="rail rail--l"/><path class="rail rail--r"/></svg>
+</div>
+
+<header class="head" data-head>
+  <div class="head__in">
+    <a class="logo" data-tip="Home" href="index.html" aria-label="Dylan Craft, home" data-hug>
+      <span class="logo__mark" aria-hidden="true">
+        <img class="logo__a" src="assets/icons/logo-a.svg" width="23.2173" height="28.5016" alt="">
+        <span class="logo__b"><img src="assets/icons/logo-b.svg" width="23.2186" height="28.5016" alt=""></span>
+      </span>
+      <span class="logo__txt"><b>Dylan Craft<i>.</i></b><small>Design &amp; code</small></span>
+    </a>
+    <p class="head__place"><span>Hanoi, Vietnam</span><time data-clock>9:00 am</time></p>
+    <a class="head__mail" data-tip="Email" href="mailto:hello@dylantran.me" data-hug data-scramble-group><span data-scramble>hello@</span><span data-scramble>dylantran.me</span></a>
+    <a class="btn head__cta" data-tip="" href="#contact" data-magnet data-hug><span class="btn__t">Get in touch</span><i class="btn__sq"></i></a>
+  </div>
+  <div class="hline head__line" data-line><i class="node"></i><i class="node"></i></div>
+</header>
+
+<main id="main">
+
+  <section class="hero" data-section="hero">
+    <ul class="hero__tags" data-tags>
+      <li><i>[</i><span>Product Design</span><i>]</i></li>
+      <li><i>[</i><span>Web Development</span><i>]</i></li>
+      <li><i>[</i><span>Website Design</span><i>]</i></li>
+    </ul>
+    <p class="hero__lead" data-lines>Making a page is easy now. Making one that people trust and remember still takes a designer <b>who knows how to build.</b></p>
+    <h1 class="hero__title" data-hero-title aria-label="Creative Design Engineer.">
+      <span class="hero__row" aria-hidden="true"><span class="k">Creative</span></span>
+      <span class="hero__row" aria-hidden="true"><span class="k">Design</span></span>
+      <span class="hero__row" aria-hidden="true"><span class="k">Engineer</span><i class="period" data-sq="hero"></i></span>
+    </h1>
+    <div class="hero__mini">
+      <p><span data-count="30" data-pad="0">30</span>+ projects shipped</p>
+      <div class="hero__slot" data-reel-slot><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+    </div>
+    <div class="hline" data-line="hero"><i class="node"></i><i class="node"></i></div>
+  </section>
+
+  <section class="reel" data-section="reel" aria-label="Showreel">
+    <div class="reel__frame" data-reel-frame>
+      <div class="reel__box" data-reel-box>
+        <button class="reel__media" data-reel-open data-gl="reel" data-cursor="Play" aria-label="Play the showreel with sound">
+          <video muted loop playsinline autoplay preload="auto" data-reel-video></video><script>REEL.fit(document.currentScript.previousElementSibling)</script>
+        </button>
+        <span class="reel__meta reel__meta--l" aria-hidden="true">[ Showreel ]</span>
+        <span class="reel__meta reel__meta--r" aria-hidden="true"><span data-reel-time>00:00</span> / <span data-reel-dur>00:16</span></span>
+      </div>
+    </div>
+    <div class="hline" data-line="reel"><i class="node"></i><i class="node"></i></div>
+  </section>
+
+  <section class="about" id="about" data-section="about">
+    <p class="about__txt" data-fill>I’m Dylan. I use whatever gets the idea across: a sketch, a prototype or real code. The tool changes, the standard does not.</p>
+    <span class="rlabel" data-rlabel style="--at:41.6rem">[&nbsp; About &nbsp;]</span>
+    <dl class="stats">
+      <div><dt>Years of experience</dt><dd data-odo="3">3</dd></div>
+      <div><dt>Projects shipped</dt><dd data-odo="30">30+</dd></div>
+    </dl>
+    <ul class="social">
+      <li><a href="#" data-tip="Instagram" aria-label="Instagram" data-hug data-magnet><img src="assets/icons/instagram.svg" width="24" height="24" alt=""></a></li>
+      <li><a href="#" data-tip="X" aria-label="X" data-hug data-magnet><img src="assets/icons/x.svg" width="24" height="24" alt=""></a></li>
+      <li><a href="#" data-tip="LinkedIn" aria-label="LinkedIn" data-hug data-magnet><img src="assets/icons/linkedin.svg" width="24" height="24" alt=""></a></li>
+    </ul>
+    <div class="portrait" data-gl="halftone" data-reveal><img src="assets/img/portrait.webp" width="576" height="576" alt="Portrait of Dylan"></div>
+    <div class="hline" data-line="about"><i class="node"></i><i class="node"></i></div>
+  </section>
+
+  <section class="works" id="works" data-section="works">
+    <h2 class="works__title brk" data-brackets><i>[</i><span>Selected Work</span><i>]</i></h2>
+    <span class="rlabel" data-rlabel style="--at:92rem">[&nbsp; Projects &nbsp;]</span>
+    <span class="rlabel rlabel--r" data-rlabel style="--at:199.2rem">[&nbsp; Projects &nbsp;]</span>
+
+    <article class="card card--1" data-speed="-.06">
+      <a href="project.html?p=mseller" data-card="mseller" data-cursor="View">
+        <div class="card__frame"><div class="card__media" data-gl="img" data-reveal><img src="assets/img/mseller.webp" width="1324" height="972" alt="mSeller, sales management app held in one hand"></div><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+        <div class="card__row"><div><h3 class="k">mSeller</h3><p class="card__tags"><span class="tag"><i>[ </i>UI/UX<i> ]</i></span></p></div><span class="go" aria-hidden="true"><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""></span></div>
+      </a>
+    </article>
+
+    <article class="card card--2" data-speed=".05">
+      <a href="project.html?p=anvui" data-card="anvui" data-cursor="View">
+        <div class="card__frame"><div class="card__media" data-gl="scene" data-scene="anvui" data-reveal><canvas width="1142" height="756" role="img" aria-label="Anvui Transport, animated landing page mockup"></canvas></div><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+        <div class="card__row"><div><h3 class="k">anvui transport</h3><p class="card__tags"><span class="tag"><i>[ </i>Landing Page Design<i> ]</i></span></p></div><span class="go" aria-hidden="true"><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""></span></div>
+      </a>
+    </article>
+
+    <article class="card card--3" data-speed="-.04">
+      <a href="project.html?p=nina" data-card="nina" data-cursor="View">
+        <div class="card__frame"><div class="card__media" data-gl="video" data-reveal><video src="assets/video/nina-loop.mp4" poster="assets/img/nina.webp" muted loop playsinline preload="metadata" aria-label="NINA hair salon film"></video></div><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+        <div class="card__row"><div><h3 class="k">NINA CONCEPT</h3><p class="card__tags"><span class="tag"><i>[ </i>Website Design<i> ]</i></span><em>/</em><span class="tag"><i>[ </i>Webflow Development<i> ]</i></span></p></div><span class="go" aria-hidden="true"><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""></span></div>
+      </a>
+    </article>
+
+    <article class="card card--4" data-speed=".04">
+      <a href="project.html?p=macs" data-card="macs" data-cursor="View">
+        <div class="card__frame"><div class="card__media" data-gl="scene" data-scene="macs" data-reveal><canvas width="1142" height="756" role="img" aria-label="Mac's Heating, animated thermostat mockup"></canvas></div><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+        <div class="card__row"><div><h3 class="k">Mac’s heating</h3><p class="card__tags"><span class="tag"><i>[ </i>Website Design<i> ]</i></span><em>/</em><span class="tag"><i>[ </i>Webflow Development<i> ]</i></span></p></div><span class="go" aria-hidden="true"><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""></span></div>
+      </a>
+    </article>
+
+    <article class="card card--5" data-speed="-.08">
+      <a href="project.html?p=winni" data-card="winni" data-cursor="View">
+        <div class="card__frame"><div class="card__media" data-gl="img" data-reveal><img src="assets/img/winni.webp" width="1324" height="972" alt="Winni, flower shop app on a phone resting on pink leather"></div><i class="node"></i><i class="node"></i><i class="node"></i><i class="node"></i></div>
+        <div class="card__row"><div><h3 class="k">winni</h3><p class="card__tags"><span class="tag"><i>[ </i>UI UX<i> ]</i></span></p></div><span class="go" aria-hidden="true"><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24.svg" width="24" height="24" alt=""></span></div>
+      </a>
+    </article>
+  </section>
+
+  <section class="services" id="services" data-section="services">
+    <div class="hline hline--top" data-line="services"><i class="node"></i><i class="node"></i></div>
+    <h2 class="services__title brk" data-brackets><i>[</i><span>What I can take on.</span><i>]</i></h2>
+    <div class="services__band" data-band aria-hidden="true"></div>
+    <ol class="services__list" data-services>
+      <li class="svc is-on"><button type="button" aria-expanded="true"><span class="svc__n">01</span><span class="svc__t k">Web Development</span></button><div class="svc__d"><p>I build what gets designed, with custom code or on a platform your team already knows, and with the motion left in.</p></div></li>
+      <li class="svc"><button type="button" aria-expanded="false"><span class="svc__n">02</span><span class="svc__t k">Website Design</span></button><div class="svc__d"><p>Pages planned around what a visitor needs to decide: what you do, why you, and what to click next.</p></div></li>
+      <li class="svc"><button type="button" aria-expanded="false"><span class="svc__n">03</span><span class="svc__t k">Product Design</span></button><div class="svc__d"><p>Apps, dashboards and internal tools. Dense data gets a clear order, and common tasks take fewer clicks.</p></div></li>
+      <li class="svc"><button type="button" aria-expanded="false"><span class="svc__n">04</span><span class="svc__t k">SEO / AEO</span></button><div class="svc__d"><p>Clean headings, real links and structured data, so search engines and AI answers can read and quote your pages.</p></div></li>
+    </ol>
+    <a class="services__work" href="#works" data-cursor="Explore" aria-label="Explore the work">
+      <div class="services__img" data-gl="swap">
+        <img src="assets/img/svc-webflow.webp" width="1212" height="948" alt=""><img src="assets/img/nina.webp" width="1600" height="1056" alt=""><img src="assets/img/svc-dashboard.webp" width="1324" height="972" alt=""><canvas data-scene="seo" width="700" height="428"></canvas>
+      </div>
+      <span class="services__more">Explore the work <img src="assets/icons/arrow-16.svg" width="16" height="16" alt=""></span>
+    </a>
+  </section>
+
+  <section class="faq" id="faq" data-section="faq">
+    <div class="hline hline--top" data-line="faq"><i class="node"></i><i class="node"></i></div>
+    <div class="faq__side">
+      <h2 class="k" data-rise>Common Questions.</h2>
+      <p data-lines>Something else? Send me an email.</p>
+    </div>
+    <span class="rlabel" data-rlabel style="--at:51.2rem">[&nbsp; FAQ &nbsp;]</span>
+    <div class="faq__list" data-faq>
+      <div class="qa"><h3><button type="button" aria-expanded="false" aria-controls="a1"><span class="k">How long does a project take?</span><i class="qa__sq"></i></button></h3><div class="qa__a" id="a1"><p>A landing page takes about one week, a full website about three and a dashboard about four. A larger product design can run up to two months. You know the start and launch dates before we begin.</p></div></div>
+      <div class="qa is-open"><h3><button type="button" aria-expanded="true" aria-controls="a2"><span class="k">Do you work alone or with a team?</span><i class="qa__sq"></i></button></h3><div class="qa__a" id="a2"><p>Both. On most projects you work with me directly, from the first call to launch. For agencies and in-house teams, I join your process and work in your files and tools.</p></div></div>
+      <div class="qa"><h3><button type="button" aria-expanded="false" aria-controls="a3"><span class="k">Do you use templates?</span><i class="qa__sq"></i></button></h3><div class="qa__a" id="a3"><p>No. Every project starts from your goals and your brand, so layouts, components and motion are drawn for you. Already have a design? I can build it as it is.</p></div></div>
+      <div class="qa"><h3><button type="button" aria-expanded="false" aria-controls="a4"><span class="k">Can my team edit the site after launch?</span><i class="qa__sq"></i></button></h3><div class="qa__a" id="a4"><p>Yes, if you want to. For teams that edit often, I set up Webflow or another CMS around the things you change most. For sites that rarely change, plain code is lighter and I hand it over with notes.</p></div></div>
+      <div class="qa"><h3><button type="button" aria-expanded="false" aria-controls="a5"><span class="k">How much does a project cost?</span><i class="qa__sq"></i></button></h3><div class="qa__a" id="a5"><p>It depends on three things: how many pages or screens, how much custom motion you want and how much content is ready. You get a scope and a price before any work starts.</p></div></div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact" data-section="cta">
+    <div class="hline hline--top" data-line="cta"><i class="node"></i><i class="node"></i></div>
+    <p class="cta__slot" data-decode>[&nbsp; Open to new projects, remote or in Hanoi &nbsp;]</p>
+    <h2 class="cta__title" data-cta aria-label="Ready to get started?">
+      <span class="cta__row" aria-hidden="true"><span class="k">ready to</span></span>
+      <span class="cta__row cta__row--y" aria-hidden="true"><i class="cta__b">[</i><span class="k">get started?</span><i class="cta__b">]</i></span>
+    </h2>
+    <p class="cta__p" data-lines>Tell me what is not working today. I will reply with questions, a scope and a price before any work starts.</p>
+    <button class="btn cta__mail" data-tip="Copy" type="button" data-copy="hello@dylantran.me" data-magnet data-hug><span class="btn__t" data-copy-t>hello@dylantran.me</span><i class="btn__sq" data-sq="cta"></i></button>
+  </section>
+</main>
+
+<footer class="foot" data-section="foot">
+  <div class="hline hline--top" data-line="foot"><i class="node"></i><i class="node"></i></div>
+  <div class="foot__l">
+    <h2 class="k" data-rise>I can write first.</h2>
+    <form class="news" data-news novalidate>
+      <label class="sr" for="email">Your email</label>
+      <input id="email" name="email" type="email" placeholder="Your email" autocomplete="off" required>
+      <button type="submit" data-tip="Send" aria-label="Send" data-hug><i class="news__sq" data-sq="foot"></i><span class="news__go"><img src="assets/icons/arrow-24-dark.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24-dark.svg" width="24" height="24" alt=""></span></button>
+    </form>
+    <p class="news__hint" data-news-hint role="status">Leave your email and I will get in touch. No&nbsp;newsletter.</p>
+  </div>
+  <nav class="foot__nav" aria-label="Footer">
+    <ul>
+      <li><a href="#about" data-roll data-tip="Go">About</a></li><li><a href="#works" data-roll data-tip="Go">Projects</a></li><li><a href="playground.html" data-roll data-tip="Open">Playground</a></li><li><a href="#contact" data-roll data-tip="Go">Contact</a></li>
+    </ul>
+    <ul>
+      <li><a href="mailto:hello@dylantran.me" data-roll data-tip="Email">Email</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li><li><a href="#" data-roll data-tip="Visit">Facebook</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li><li><a href="#" data-roll data-tip="Visit">Instagram</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li>
+    </ul>
+  </nav>
+  <div class="foot__c">
+    <div class="hline hline--top" data-line="credits"><i class="node"></i><i class="node"></i></div>
+    <small>© Dylan Craft</small><a href="#" data-tip="Read">Privacy Policy</a><a href="#" data-tip="Read">Terms of Service</a>
+  </div>
+</footer>
+
+<div class="sq" id="sq" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><em></em></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<dialog class="player" id="player" aria-label="Showreel">
+  <video playsinline preload="none" data-player-video></video><script>REEL.fit(document.currentScript.previousElementSibling)</script>
+  <button type="button" class="btn player__x" data-player-close><span class="btn__t">Close</span><i class="btn__sq"></i></button>
+  <div class="player__bar" data-player-bar><i></i></div>
+</dialog>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/CustomEase.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/scenes.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/motion.js"></script>
+<script src="assets/js/gl.js"></script>
+<script src="assets/js/square.js"></script>
+<script src="assets/js/media.js"></script>
+<script src="assets/js/intro.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

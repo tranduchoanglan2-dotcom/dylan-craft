@@ -1,0 +1,10 @@
+# Giữ trên máy, không đưa lên repo công khai
+# docs: ghi chú nội dung còn đang bàn; tools/versions: backup cũ; tools/reel: nguồn dựng showreel (62 MB)
+docs/
+tools/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/
+*.log

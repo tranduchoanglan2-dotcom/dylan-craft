@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground - Dylan Craft</title>
+<meta name="description" content="Three tools to play with: try to break a live page, read it the way Google does, and drop your project on a calendar.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/lab.css">
+<link rel="stylesheet" href="assets/css/motion.css">
+<script src="assets/js/boot.js"></script>
+</head>
+<body data-page="play">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<canvas class="gl" id="gl" aria-hidden="true"></canvas>
+<div class="rails" data-rails aria-hidden="true">
+  <svg><path class="rail rail--l"/><path class="rail rail--r"/></svg>
+</div>
+
+<header class="head" data-head>
+  <div class="head__in">
+    <a class="logo" data-tip="Home" href="index.html" aria-label="Dylan Craft, home" data-hug>
+      <span class="logo__mark" aria-hidden="true">
+        <img class="logo__a" src="assets/icons/logo-a.svg" width="23.2173" height="28.5016" alt="">
+        <span class="logo__b"><img src="assets/icons/logo-b.svg" width="23.2186" height="28.5016" alt=""></span>
+      </span>
+      <span class="logo__txt"><b>Dylan Craft<i>.</i></b><small>Design &amp; code</small></span>
+    </a>
+    <p class="head__place"><span>Hanoi, Vietnam</span><time data-clock>9:00 am</time></p>
+    <a class="head__mail" data-tip="Email" href="mailto:hello@dylantran.me" data-hug data-scramble-group><span data-scramble>hello@</span><span data-scramble>dylantran.me</span></a>
+    <a class="btn head__cta" data-tip="" href="#book" data-magnet data-hug><span class="btn__t">Get in touch</span><i class="btn__sq"></i></a>
+  </div>
+  <div class="hline head__line" data-line><i class="node"></i><i class="node"></i></div>
+</header>
+
+<main id="main">
+
+  <section class="l-hero" data-section="hero">
+    <p class="l-lead" data-lines>Three sections you can play with. Each one proves a service instead of describing it.</p>
+    <ol class="l-list">
+      <li><a href="#break" data-tip="Go" data-hug data-scramble-group><i>01</i><span data-scramble>Stress test</span></a></li>
+      <li><a href="#readers" data-tip="Go" data-hug data-scramble-group><i>02</i><span data-scramble>Four readers</span></a></li>
+      <li><a href="#book" data-tip="Go" data-hug data-scramble-group><i>03</i><span data-scramble>Drop it in</span></a></li>
+    </ol>
+    <h1 class="k l-title" data-l-title>Playground</h1>
+  </section>
+
+  <section class="lab" id="break" data-section="break">
+    <div class="hline hline--top" data-line="break"><i class="node"></i><i class="node"></i></div>
+    <span class="rlabel" data-rlabel style="--at:58rem">[&nbsp; Stress test &nbsp;]</span>
+    <div class="lab__head">
+      <h2 class="k lab__h" data-h="break" data-rise>Try to<br>break it</h2>
+      <div class="lab__side">
+        <p data-lines data-touch="Most layouts only survive perfect content. This is a live page, not a picture: poke its parts and throw the worst at it.">Most layouts only survive perfect content. This is a live page, not a picture: pull its edge, grab its parts, throw the worst at it.</p>
+        <dl class="score"><div><dt>Hits</dt><dd class="k" data-hits>0</dd></div><div><dt>Parts checked</dt><dd class="k" data-parts>0</dd></div><div><dt>Broken</dt><dd class="k" data-broken>0</dd></div></dl>
+      </div>
+    </div>
+    <div class="stage" data-stage>
+      <div class="stage__marks" data-marks aria-hidden="true"></div>
+      <svg class="stage__bg" aria-hidden="true"><path/></svg>
+      <div class="site" data-site role="group" aria-label="Demo page of a hair salon" data-cursor="Grab">
+        <div class="s-in">
+          <div class="s-nav"><b data-b data-t="logo"></b><span class="s-links"><span data-b data-t="n1"></span><span data-b data-t="n2"></span><span data-b data-t="n3"></span><span data-b data-t="n4"></span></span><span class="s-menu" data-b data-t="menu"></span><span class="s-book" data-b data-t="book"></span></div>
+          <h3 class="s-h"></h3>
+          <p class="s-p" data-b data-t="p"></p>
+          <span class="s-cta" data-b data-t="cta"></span>
+          <figure class="s-f s-f1" data-b data-pic><img src="assets/img/nina-film-21.webp" alt="A stylist and her client laughing at a phone at NINA" draggable="false"><figcaption>NINA</figcaption></figure>
+          <div class="s-fact" data-b><i data-t="k1"></i><span data-t="v1"></span></div>
+          <div class="s-fact" data-b><i data-t="k2"></i><span data-t="v2"></span></div>
+          <div class="s-fact" data-b><i data-t="k3"></i><span data-t="v3"></span></div>
+          <figure class="s-f s-f2" data-b data-pic><img src="assets/img/nina-first-cut.webp" alt="Scissors and a comb cutting dark hair" draggable="false"><figcaption>NINA</figcaption></figure>
+        </div>
+      </div>
+      <canvas class="stage__fx" data-fx aria-hidden="true"></canvas>
+      <button class="grip" data-grip data-cursor="Pull" role="slider" aria-label="Width of the demo page" aria-valuemin="280"><i></i><span data-w>1184 px</span></button>
+    </div>
+    <p class="stage__say" data-say aria-live="polite" data-touch="Tap a problem to throw it at the page.">Click a problem, or drag it and throw it at the page.</p>
+    <div class="ammo" data-ammo>
+      <button data-hit="narrow" data-hug><i></i><span data-narrow>320 px screen</span></button>
+      <button data-hit="long" data-hug><i></i><span>German words</span></button>
+      <button data-hit="big" data-hug><i></i><span>200% text</span></button>
+      <button data-hit="arabic" data-hug><i></i><span>Right to left</span></button>
+      <button data-hit="nophoto" data-hug><i></i><span>Missing photos</span></button>
+      <button data-hit="quake" data-hug><i></i><span>Earthquake</span></button>
+      <label class="ammo__in"><span class="sr">Your business name</span><input type="text" maxlength="60" placeholder="Your business name" autocomplete="off" spellcheck="false" data-name></label>
+      <button class="ammo__x" data-hit="reset" data-hug><span>Clean up</span></button>
+    </div>
+  </section>
+
+  <section class="lab lab--rd" id="readers" data-section="readers">
+    <div class="hline hline--top" data-line="readers"><i class="node"></i><i class="node"></i></div>
+    <div class="lab__head">
+      <h2 class="k lab__h" data-h="readers" data-rise>One page<br>Four readers</h2>
+      <div class="lab__side"><p data-lines data-touch="People are only part of your audience. Swipe across the page to see what a person, Google, an AI assistant and a screen reader each take from it.">People are only part of your audience. Move across the page to see what a person, Google, an AI assistant and a screen reader each take from it.</p></div>
+    </div>
+    <div class="rd" data-rd></div>
+    <div class="rd__tabs" data-rd-tabs></div>
+  </section>
+
+  <section class="lab lab--bk" id="book" data-section="book">
+    <div class="hline hline--top" data-line="book"><i class="node"></i><i class="node"></i></div>
+    <span class="rlabel" data-rlabel style="--at:52rem">[&nbsp; Booking &nbsp;]</span>
+    <div class="lab__head">
+      <h2 class="k lab__h" data-h="book" data-rise>Drop your<br>project in</h2>
+      <div class="lab__side"><p data-lines>Pick a project and drop it on the calendar. It flows around the days that are taken and shows a planned launch date.</p></div>
+    </div>
+    <div class="bk">
+      <div class="bk__tray" data-tray role="group" aria-label="Project type"></div>
+      <div class="bk__adds" data-adds role="group" aria-label="Extras"></div>
+      <div class="cal" data-cal tabindex="0" role="slider" aria-label="Start day" data-cursor="Drag"></div>
+      <div class="bk__out">
+        <dl class="stats2"><div><dt>Start</dt><dd class="k" data-start>-</dd></div><div><dt>Goes live</dt><dd class="k" data-live>-</dd></div></dl>
+        <p class="bk__note" data-note aria-live="polite"></p>
+        <a class="btn" data-tip="Email" data-ask data-magnet data-hug href="#"><span class="btn__t">Ask for these dates</span><i class="btn__sq"></i></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" data-section="foot">
+  <div class="hline hline--top" data-line="foot"><i class="node"></i><i class="node"></i></div>
+  <div class="foot__l">
+    <h2 class="k" data-rise>I can write first.</h2>
+    <form class="news" data-news novalidate>
+      <label class="sr" for="email">Your email</label>
+      <input id="email" name="email" type="email" placeholder="Your email" autocomplete="off" required>
+      <button type="submit" data-tip="Send" aria-label="Send" data-hug><i class="news__sq" data-sq="foot"></i><span class="news__go"><img src="assets/icons/arrow-24-dark.svg" width="24" height="24" alt=""><img src="assets/icons/arrow-24-dark.svg" width="24" height="24" alt=""></span></button>
+    </form>
+    <p class="news__hint" data-news-hint role="status">Leave your email and I will get in touch. No&nbsp;newsletter.</p>
+  </div>
+  <nav class="foot__nav" aria-label="Footer">
+    <ul>
+      <li><a href="index.html#about" data-roll data-tip="Go">About</a></li><li><a href="index.html#works" data-roll data-tip="Go">Projects</a></li><li><a href="playground.html" data-roll data-tip="Open">Playground</a></li><li><a href="index.html#contact" data-roll data-tip="Go">Contact</a></li>
+    </ul>
+    <ul>
+      <li><a href="mailto:hello@dylantran.me" data-roll data-tip="Email">Email</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li><li><a href="#" data-roll data-tip="Visit">Facebook</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li><li><a href="#" data-roll data-tip="Visit">Instagram</a><img src="assets/icons/arrow-14.svg" width="14" height="14" alt=""></li>
+    </ul>
+  </nav>
+  <div class="foot__c">
+    <div class="hline hline--top" data-line="credits"><i class="node"></i><i class="node"></i></div>
+    <small>© Dylan Craft</small><a href="#" data-tip="Read">Privacy Policy</a><a href="#" data-tip="Read">Terms of Service</a>
+  </div>
+</footer>
+
+<div class="sq" id="sq" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><em></em></div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/CustomEase.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/scenes.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/motion.js"></script>
+<script src="assets/js/gl.js"></script>
+<script src="assets/js/square.js"></script>
+<script src="assets/js/media.js"></script>
+<script src="assets/js/lab.js"></script>
+</body>
+</html>
